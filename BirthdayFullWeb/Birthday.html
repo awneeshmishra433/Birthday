@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+    <!-- Floating Balloons Background -->
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+
+    <div class="container mx-auto max-w-6xl p-4">
+
+        <!-- Header and Navigation -->
+        <header class="bg-white/80 backdrop-blur-md rounded-xl shadow-md sticky top-4 z-50 p-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600" data-page="home" style="color: rgb(215, 53, 166);">For Awneesh Mishra</a>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-6">
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300 active" data-page="home">Home</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="wish">Wish</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="surprise">Surprise</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="memory">Memories</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="feelings">Feelings</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="songs">Soundtrack</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="reply">Reply</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-600 hover:bg-gray-200 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </header>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 h-full w-64 bg-white shadow-lg z-50 p-6 md:hidden">
+            <button id="close-mobile-menu" class="absolute top-4 right-4 p-2 rounded-md text-gray-600 hover:bg-gray-200">
+                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <nav class="flex flex-col space-y-6 mt-10">
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300 active" data-page="home">Home</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="wish">Wish</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="surprise">Surprise</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="memory">Memories</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="feelings">Feelings</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="songs">Soundtrack</a>
+                <a href="#" class="nav-link text-gray-600 hover:text-indigo-600 transition duration-300" data-page="reply">Reply</a>
+            </nav>
+        </div>
+
+
+        <!-- Main content where pages will be swapped -->
+        <main id="main-content" class="mt-8">
+            <!-- Home Page -->
+            <section id="home" class="page active text-center">
+                <div class="bg-white rounded-xl shadow-lg p-8 md:p-12">
+                  <!-- https://placehold.co/800x400/6366f1/ffffff?text=Happy+Birthday! -->
+                    <img src="wish.jpg" alt="Happy Birthday" class="rounded-lg w-full h-auto object-cover mb-8" style="height: 500px; width: 500px; margin-left: 250px;">
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-800">Awneesh Mishra</h1>
+                    <p class="mt-4 text-lg md:text-xl text-gray-600">A day to celebrate the wonderful person you are. This is all for you.</p>
+                    <button class="mt-8 bg-indigo-600 text-white font-bold py-3 px-8 rounded-full hover:bg-indigo-700 transition duration-300 transform hover:scale-105" onclick="showPage('wish')" style="background-color: rgb(225, 95, 121);" >Start the Celebration</button>
+                </div>
+            </section>
+
+            <!-- Wish Page -->
+            <section id="wish" class="page">
+                <div class="bg-white rounded-xl shadow-lg p-8 md:p-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-6">A Birthday Wish For You</h2>
+                    <div class="text-left text-gray-700 leading-relaxed text-lg space-y-4">
+                        <p>My Dearest [Name],</p>
+                        <p>On this special day, I want to wish you the happiest of birthdays. May your year ahead be filled with everything you've been hoping for - endless joy, incredible opportunities, and unforgettable moments.</p>
+                        <p>You bring so much light and happiness to everyone around you, and today is our chance to give a little of that back. Thank you for being you.</p>
+                        <p>Here's to another amazing trip around the sun! Cheers to you and all the great things to come.</p>
+                        <p class="text-right mt-6">With all my love,<br>[Your Name]</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Surprise Page -->
+            <section id="surprise" class="page text-center">
+                <div class="bg-white rounded-xl shadow-lg p-8 md:p-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Your Big Surprise!</h2>
+                    <p class="text-lg text-gray-600 mb-8">Because you deserve to be celebrated in a big way... we've planned something special!</p>
+                    <!-- This can be replaced with surprise details, a video, etc. -->
+                    <div class="aspect-w-16 aspect-h-9">
+                        <iframe class="rounded-lg" src="https://www.youtube.com/embed/g2g58vtnLgo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-6 text-gray-700">This is a placeholder video. You can replace the 'src' link with a personal video montage from friends and family!</p>
+                </div>
+            </section>
+
+            <!-- Memory Page -->
+            <section id="memory" class="page">
+                 <div class="bg-white rounded-xl shadow-lg p-8 md:p-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">Down Memory Lane</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Memory Card 1 -->
+                        <div class="memory-card bg-gray-50 rounded-lg overflow-hidden shadow">
+                            <img src="https://placehold.co/400x300/a5b4fc/ffffff?text=Our+First+Trip" alt="Memory 1" class="w-full h-48 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x300/cccccc/ffffff?text=Image';">
+                            <div class="p-4">
+                                <h3 class="font-bold">Our First Trip</h3>
+                                <p class="text-sm text-gray-600 mt-2">Remember this? We were so young and the adventure was just beginning. An unforgettable time.</p>
+                            </div>
+                        </div>
+                         <!-- Memory Card 2 -->
+                        <div class="memory-card bg-gray-50 rounded-lg overflow-hidden shadow">
+                            <img src="https://placehold.co/400x300/818cf8/ffffff?text=That+Funny+Dinner" alt="Memory 2" class="w-full h-48 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x300/cccccc/ffffff?text=Image';">
+                            <div class="p-4">
+                                <h3 class="font-bold">That Funny Dinner</h3>
+                                <p class="text-sm text-gray-600 mt-2">I still laugh thinking about this night. A simple dinner that turned into a core memory.</p>
+                            </div>
+                        </div>
+                         <!-- Memory Card 3 -->
+                        <div class="memory-card bg-gray-50 rounded-lg overflow-hidden shadow">
+                            <img src="https://placehold.co/400x300/6366f1/ffffff?text=Graduation+Day" alt="Memory 3" class="w-full h-48 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x300/cccccc/ffffff?text=Image';">
+                            <div class="p-4">
+                                <h3 class="font-bold">Graduation Day</h3>
+                                <p class="text-sm text-gray-600 mt-2">So proud of everything you accomplished. This day was such a milestone and a joy to celebrate with you.</p>
+                            </div>
+                        </div>
+                        <!-- Add more cards as needed -->
+                    </div>
+                 </div>
+            </section>
+
+            <!-- Feelings/Love Page -->
+            <section id="feelings" class="page">
+                <div class="bg-white rounded-xl shadow-lg p-8 md:p-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">From My Heart to Yours</h2>
+                    <div class="space-y-8 text-gray-700">
+                        <div>
+                            <h3 class="text-2xl font-bold border-b-2 border-indigo-200 pb-2 mb-4">What I Admire Most</h3>
+                            <p>It's hard to put into words, but I've always admired your [mention a quality, e.g., kindness, resilience, sense of humor]. The way you [give an example] is truly inspiring and one of the many reasons I feel so lucky to have you in my life.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold border-b-2 border-indigo-200 pb-2 mb-4">How You've Changed My Life</h3>
+                            <p>Before you, I never knew [mention something positive]. You've shown me what it means to be truly [adjective, e.g., happy, understood, brave]. My life is infinitely better with you in it, and for that, I am forever grateful.</p>
+                        </div>
+                         <div>
+                            <h3 class="text-2xl font-bold border-b-2 border-indigo-200 pb-2 mb-4">My Love For You</h3>
+                            <p>My love for you is [describe it]. It's the feeling of home, the excitement of adventure, and the comfort of knowing I have a true partner. Thank you for everything. I love you more than words can say.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Songs Page -->
+            <section id="songs" class="page">
+                <div class="bg-white rounded-xl shadow-lg p-8 md:p-12 text-center">
+                     <h2 class="text-3xl md:text-4xl font-bold mb-6">Our Soundtrack</h2>
+                     <p class="text-lg text-gray-600 mb-8">Every memory has its song. Here are a few that always make me think of you.</p>
+                     <!-- Replace with your Spotify Playlist embed code -->
+                     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4Y4jP5Nn32j?utm_source=generator" width="100%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+                </div>
+            </section>
+
+            <!-- Reply Page -->
+            <!-- Reply Page -->
+<!-- Reply Page -->
+<section id="reply" class="page">
+  <div class="bg-white rounded-xl shadow-lg p-8 md:p-12 max-w-2xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-6">Send a Message</h2>
+    <p class="text-center text-gray-600 mb-8">Let me know your thoughts! I'd love to hear from you.</p>
+    
+    <!-- WhatsApp Reply -->
+    <div class="text-center mb-8">
+      <a id="whatsapp-link"
+         href="https://wa.me/6394577225?text=Happy%20Birthday!"
+         target="_blank"
+         class="inline-block bg-green-500 text-white font-bold py-3 px-8 rounded-full hover:bg-green-600 transition duration-300">
+        💬 Send on WhatsApp
+      </a>
+      <p class="mt-2 text-gray-500 text-sm">Click to reply directly on WhatsApp</p>
+    </div>
+
+    <!-- Or keep form if you still want -->
+    <form id="reply-form">
+      <div class="mb-4">
+        <label for="name" class="block text-gray-700 font-bold mb-2">Your Name</label>
+        <input type="text" id="name" name="name" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="[Name]" required>
+      </div>
+      <div class="mb-6">
+        <label for="message" class="block text-gray-700 font-bold mb-2">Your Message</label>
+        <textarea id="message" name="message" rows="5" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Write your message here..." required></textarea>
+      </div>
+      <div class="text-center">
+        <button type="submit" class="bg-indigo-600 text-white font-bold py-3 px-8 rounded-full hover:bg-indigo-700 transition duration-300">
+          Send Your Love (via SMS)
+        </button>
+      </div>
+    </form>
+
+    <div id="form-confirmation" class="hidden mt-6 text-center text-green-600 font-bold">
+      <p>✅ Thank you! Your message has been sent!</p>
+    </div>
+  </div>
+</section>
+        </main>
+    </div>
+    <script>
+  // WhatsApp Reply Button with dynamic text
+  const whatsappLink = document.getElementById("whatsapp-link");
+  const replyForm = document.getElementById("reply-form");
+  const formConfirmation = document.getElementById("form-confirmation");
+
+  if (replyForm) {
+    replyForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const message = document.getElementById("message").value;
+
+      // Build WhatsApp URL
+      const phoneNumber = "6394577225"; // your WhatsApp number
+      const text = encodeURIComponent(`${name} says: ${message}`);
+      whatsappLink.href = `https://wa.me/${phoneNumber}?text=${text}`;
+
+      // Auto-open WhatsApp after form submit
+      window.open(whatsappLink.href, "_blank");
+
+      // Confirmation message
+      replyForm.style.display = "none";
+      formConfirmation.classList.remove("hidden");
+    });
+  }
+
+  // Navigation handling
+  const navLinks = document.querySelectorAll('.nav-link');
+  const pages = document.querySelectorAll('.page');
+  const mainContent = document.getElementById('main-content');
+  const mobileMenuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const closeMobileMenuButton = document.getElementById('close-mobile-menu');
+
+  function showPage(pageId) {
+    // Hide all pages
+    pages.forEach(page => {
+      page.classList.remove('active');
+    });
+
+    // Show the target page
+    const targetPage = document.getElementById(pageId);
+    if (targetPage) {
+      targetPage.classList.add('active');
+    }
+
+    // Update active state for nav links
+    navLinks.forEach(link => {
+      if (link.dataset.page === pageId) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    });
+
+    // Close mobile menu after navigation
+    if (mobileMenu.classList.contains('open')) {
+      mobileMenu.classList.remove('open');
+    }
+
+    // Scroll to top
+    window.scrollTo(0, 0);
+  }
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const pageId = link.dataset.page;
+      showPage(pageId);
+    });
+  });
+
+  // Mobile Menu Toggle
+  mobileMenuButton.addEventListener('click', () => {
+    mobileMenu.classList.add('open');
+  });
+
+  closeMobileMenuButton.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+  });
+
+  // Show home page by default
+  showPage('home');
+</script>
+</body>
+</html>

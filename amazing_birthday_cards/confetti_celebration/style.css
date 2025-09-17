@@ -1,0 +1,13 @@
+body, html {
+  margin: 0; padding: 0; height: 100%;
+  background: #f6e5ff;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden; font-family: 'Arial', sans-serif;
+}
+.message {
+  position: absolute;
+  font-size: 3em; color: #612f74; text-shadow: 2px 2px #fff;
+  animation: fadeIn 2s ease-in-out;
+}
+@keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; }

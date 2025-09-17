@@ -1,0 +1,1 @@
+// Simple flickering candle already handled by CSS animation
